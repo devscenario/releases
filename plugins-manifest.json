@@ -1,7 +1,22 @@
 {
   "schemaVersion": 1,
-  "updatedAt": "2026-12-01T21:51:29Z",
+  "updatedAt": "2026-12-02T20:49:28Z",
   "plugins": [
+    {
+      "id": "network",
+      "name": "Network",
+      "version": "1.3.26",
+      "description": "Network logs and mock response tools via in-app interceptor.",
+      "category": "NETWORK",
+      "icon": "NETWORK",
+      "jarUrl": "https://github.com/devscenario/releases/releases/download/plugin-network-v1.3.26/plugin-network-1.3.26.jar",
+      "sha256": "6582b9404587d20e1d4fabb255ffeac633ec17e06d19b736999218e22da0cca2",
+      "size": 1193372,
+      "minAppVersion": "0.9.39",
+      "dependencies": [],
+      "releaseNotes": "A mock can answer slowly: each HTTP response has a Delay (it needs the latest in-app interceptor). A mock group can be marked as global: its rules answer also when the app was opened by hand. Calls show their status as coloured text. Works with Dev Scenario 0.9.39 and later.",
+      "publishedAt": "2026-12-02T20:42:58.694022679Z"
+    },
     {
       "id": "network",
       "name": "Network",
