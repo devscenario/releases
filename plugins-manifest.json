@@ -1,7 +1,22 @@
 {
   "schemaVersion": 1,
-  "updatedAt": "2026-12-02T20:49:28Z",
+  "updatedAt": "2026-12-04T09:37:14Z",
   "plugins": [
+    {
+      "id": "network",
+      "name": "Network",
+      "version": "1.3.27",
+      "description": "Network logs and mock response tools via in-app interceptor.",
+      "category": "NETWORK",
+      "icon": "NETWORK",
+      "jarUrl": "https://github.com/devscenario/releases/releases/download/plugin-network-v1.3.27/plugin-network-1.3.27.jar",
+      "sha256": "48cd808a55cdec6eb1db4f4efe7319421c49d700c6d5780c5576041ea06f7086",
+      "size": 1202471,
+      "minAppVersion": "0.9.40",
+      "dependencies": [],
+      "releaseNotes": "A long path in the call table shows in full: scroll the Path column sideways to read it. The interceptor setup steps point to Settings › Setup library, the section's new name. Works with Dev Scenario 0.9.40 and later.",
+      "publishedAt": "2026-12-04T09:30:39.519756219Z"
+    },
     {
       "id": "network",
       "name": "Network",
