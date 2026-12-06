@@ -1,7 +1,22 @@
 {
   "schemaVersion": 1,
-  "updatedAt": "2026-12-04T09:37:14Z",
+  "updatedAt": "2026-12-06T19:16:38Z",
   "plugins": [
+    {
+      "id": "mcp",
+      "name": "AI Assistant",
+      "version": "0.9.15",
+      "description": "An in-app AI assistant, plus an MCP server for Claude Code, Copilot CLI, Codex and Gemini CLI: inspect devices and write, run and triage E2E flows.",
+      "category": "INTEGRATIONS",
+      "icon": "ASSISTANT",
+      "jarUrl": "https://github.com/devscenario/releases/releases/download/plugin-mcp-v0.9.15/plugin-mcp-0.9.15.jar",
+      "sha256": "7b7d1b25c0006b0c5edb75f6b950c6a142cb9fd6f34f40fc0c5192276c45defd",
+      "size": 1116052,
+      "minAppVersion": "1.0.1",
+      "dependencies": [],
+      "releaseNotes": "Agents give each unit, scenario and chain they create a short plain-language description, and keep it current when they change what it does. Works with Dev Scenario 1.0.1 and later.",
+      "publishedAt": "2026-12-06T19:10:46.813188060Z"
+    },
     {
       "id": "network",
       "name": "Network",
