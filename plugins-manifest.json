@@ -1,7 +1,22 @@
 {
   "schemaVersion": 1,
-  "updatedAt": "2026-12-10T18:54:26Z",
+  "updatedAt": "2026-12-10T19:04:57Z",
   "plugins": [
+    {
+      "id": "network",
+      "name": "Network",
+      "version": "1.3.28",
+      "description": "Network logs and mock response tools via in-app interceptor.",
+      "category": "NETWORK",
+      "icon": "NETWORK",
+      "jarUrl": "https://github.com/devscenario/releases/releases/download/plugin-network-v1.3.28/plugin-network-1.3.28.jar",
+      "sha256": "a2b00fe8284cc11ad3fad7de791324c34f02d5cedc559b024278308ef02a4340",
+      "size": 1203124,
+      "minAppVersion": "0.9.40",
+      "dependencies": [],
+      "releaseNotes": "The host list scrolls sideways, so long host names and paths show in full. Hovering a host no longer moves its counts. Works with Dev Scenario 0.9.40 and later.",
+      "publishedAt": "2026-12-10T18:59:20.719156690Z"
+    },
     {
       "id": "deep_links",
       "name": "Deep Links",
