@@ -1,7 +1,22 @@
 {
   "schemaVersion": 1,
-  "updatedAt": "2026-12-10T19:04:57Z",
+  "updatedAt": "2026-12-10T19:15:41Z",
   "plugins": [
+    {
+      "id": "zephyr",
+      "name": "Zephyr",
+      "version": "1.0.12",
+      "description": "Send scenario results to Zephyr Scale test cycles, from this computer and from CI.",
+      "category": "TESTING",
+      "icon": "TEST_CASES",
+      "jarUrl": "https://github.com/devscenario/releases/releases/download/plugin-zephyr-v1.0.12/plugin-zephyr-1.0.12.jar",
+      "sha256": "dca3f37f7827d9d09e9312b37df9e2c3405c391fc60e0db6d7fb5bf6def33baa",
+      "size": 638046,
+      "minAppVersion": "0.9.32",
+      "dependencies": [],
+      "releaseNotes": "Works with Dev Scenario 0.9.32 and later. The push detail window is movable by its header and resizable from its edges. Clear removes a push from the local history, after a confirmation; Zephyr itself is not changed.",
+      "publishedAt": "2026-12-10T19:09:23.979985856Z"
+    },
     {
       "id": "network",
       "name": "Network",
