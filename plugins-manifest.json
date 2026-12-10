@@ -1,7 +1,22 @@
 {
   "schemaVersion": 1,
-  "updatedAt": "2026-12-10T18:45:55Z",
+  "updatedAt": "2026-12-10T18:54:26Z",
   "plugins": [
+    {
+      "id": "deep_links",
+      "name": "Deep Links",
+      "version": "1.3.0",
+      "description": "Test deep links, app links, and universal links with variable templates.",
+      "category": "TESTING",
+      "icon": "DEEP_LINKS",
+      "jarUrl": "https://github.com/devscenario/releases/releases/download/plugin-deep_links-v1.3.0/plugin-deep_links-1.3.0.jar",
+      "sha256": "6d5a7abdb17383ded361d5f2aae7bddfaef363bbcfc6008ca908859a7f2d80f5",
+      "size": 219895,
+      "minAppVersion": "0.9.32",
+      "dependencies": [],
+      "releaseNotes": "Find with AI: the AI Assistant reads your app's source, finds every deep link it handles (manifest, navigation graphs, Info.plist and the app's own routing code) and saves each with what it opens.",
+      "publishedAt": "2026-12-10T18:49:39.522088154Z"
+    },
     {
       "id": "mcp",
       "name": "AI Assistant",
