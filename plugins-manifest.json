@@ -1,7 +1,22 @@
 {
   "schemaVersion": 1,
-  "updatedAt": "2026-12-10T19:15:41Z",
+  "updatedAt": "2026-12-14T21:38:24Z",
   "plugins": [
+    {
+      "id": "network",
+      "name": "Network",
+      "version": "1.4.0",
+      "description": "Network logs and mock response tools via in-app interceptor.",
+      "category": "NETWORK",
+      "icon": "NETWORK",
+      "jarUrl": "https://github.com/devscenario/releases/releases/download/plugin-network-v1.4.0/plugin-network-1.4.0.jar",
+      "sha256": "29d01f5e06134a38f1822a01b55ba3a72b0eea68f09441176b2b275ef0986d52",
+      "size": 1202816,
+      "minAppVersion": "1.0.3",
+      "dependencies": [],
+      "releaseNotes": "A mock's URL now names an endpoint: /cart answers /cart only, {id} stands for one path segment and /** for everything below. When several mocks fit a call, the most specific one answers. Works with Dev Scenario 1.0.3 and later.",
+      "publishedAt": "2026-12-14T21:32:31.007830944Z"
+    },
     {
       "id": "zephyr",
       "name": "Zephyr",
