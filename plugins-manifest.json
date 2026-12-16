@@ -1,7 +1,22 @@
 {
   "schemaVersion": 1,
-  "updatedAt": "2026-12-14T21:38:24Z",
+  "updatedAt": "2026-12-16T11:00:43Z",
   "plugins": [
+    {
+      "id": "mcp",
+      "name": "AI Assistant",
+      "version": "0.9.18",
+      "description": "An in-app AI assistant, plus an MCP server for Claude Code, Copilot CLI, Codex and Gemini CLI: inspect devices and write, run and triage E2E flows.",
+      "category": "INTEGRATIONS",
+      "icon": "ASSISTANT",
+      "jarUrl": "https://github.com/devscenario/releases/releases/download/plugin-mcp-v0.9.18/plugin-mcp-0.9.18.jar",
+      "sha256": "f5b0476fc96053e666a38e2cd675206f84f6b2e1ed1408344e7a3ddf4e64df07",
+      "size": 1203153,
+      "minAppVersion": "1.0.2",
+      "dependencies": [],
+      "releaseNotes": "Turning on the AI assistant with Claude Code selected no longer crashes the app. Agents now settle unknowns themselves from the project, its test data, the app's code and the device, name the defaults they picked, and ask only when a wrong guess would throw away work or the request names another project. Works with Dev Scenario 1.0.2 and later.",
+      "publishedAt": "2026-12-16T10:55:54.332338295Z"
+    },
     {
       "id": "network",
       "name": "Network",
