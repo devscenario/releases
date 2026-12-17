@@ -1,7 +1,22 @@
 {
   "schemaVersion": 1,
-  "updatedAt": "2026-12-16T11:00:43Z",
+  "updatedAt": "2026-12-17T11:56:08Z",
   "plugins": [
+    {
+      "id": "mcp",
+      "name": "AI Assistant",
+      "version": "0.9.19",
+      "description": "An in-app AI assistant, plus an MCP server for Claude Code, Copilot CLI, Codex and Gemini CLI: inspect devices and write, run and triage E2E flows.",
+      "category": "INTEGRATIONS",
+      "icon": "ASSISTANT",
+      "jarUrl": "https://github.com/devscenario/releases/releases/download/plugin-mcp-v0.9.19/plugin-mcp-0.9.19.jar",
+      "sha256": "c7acf9b2d9c124bcceb020b3e5b794c00ffa39952dc8754205a44fcd89ea2acd",
+      "size": 1223819,
+      "minAppVersion": "1.0.2",
+      "dependencies": [],
+      "releaseNotes": "Agents and scripts that don't use MCP can now call every Dev Scenario tool over a plain REST API on the same server and token; AI Assistant > Connect > Set up by hand > REST API shows two example curl calls. The tool list is short, with each tool's details on request, and screenshots can come back as files an agent can open. Tools that control the app ask each time over REST. Works with Dev Scenario 1.0.2 and later.",
+      "publishedAt": "2026-12-17T11:49:18.516703124Z"
+    },
     {
       "id": "mcp",
       "name": "AI Assistant",
