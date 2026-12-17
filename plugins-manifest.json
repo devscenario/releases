@@ -1,7 +1,22 @@
 {
   "schemaVersion": 1,
-  "updatedAt": "2026-12-17T11:56:08Z",
+  "updatedAt": "2026-12-17T12:06:29Z",
   "plugins": [
+    {
+      "id": "network",
+      "name": "Network",
+      "version": "1.4.1",
+      "description": "Network logs and mock response tools via in-app interceptor.",
+      "category": "NETWORK",
+      "icon": "NETWORK",
+      "jarUrl": "https://github.com/devscenario/releases/releases/download/plugin-network-v1.4.1/plugin-network-1.4.1.jar",
+      "sha256": "9e998fc3c9d97b76c390af037c6fec27da5deb0982952e7e232a4fa43c62db42",
+      "size": 1204569,
+      "minAppVersion": "1.0.3",
+      "dependencies": [],
+      "releaseNotes": "add_network_mocks has a shorter description for AI agents: the syntax for stream mocks, replacers and relative dates now comes from list_network_mocks help, so agents load it only when they need it. Works with Dev Scenario 1.0.3 and later.",
+      "publishedAt": "2026-12-17T12:00:51.397530109Z"
+    },
     {
       "id": "mcp",
       "name": "AI Assistant",
