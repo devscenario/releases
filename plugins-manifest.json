@@ -1,7 +1,22 @@
 {
   "schemaVersion": 1,
-  "updatedAt": "2026-12-17T12:25:49Z",
+  "updatedAt": "2026-12-18T18:52:41Z",
   "plugins": [
+    {
+      "id": "network",
+      "name": "Network",
+      "version": "1.5.0",
+      "description": "Network logs and mock response tools via in-app interceptor.",
+      "category": "NETWORK",
+      "icon": "NETWORK",
+      "jarUrl": "https://github.com/devscenario/releases/releases/download/plugin-network-v1.5.0/plugin-network-1.5.0.jar",
+      "sha256": "f96e98d58b1631ad2c79e4285d736d2a71c9179dc1ad40c416c7023908430f76",
+      "size": 1220026,
+      "minAppVersion": "1.0.6",
+      "dependencies": [],
+      "releaseNotes": "Mock groups can go in folders: Move to folder in a group's menu, a title per folder in the Groups tab with its own New group, and folders kept in Git with tracked groups. Works with Dev Scenario 1.0.6 and later.",
+      "publishedAt": "2026-12-18T18:46:50.673427812Z"
+    },
     {
       "id": "mcp",
       "name": "AI Assistant",
